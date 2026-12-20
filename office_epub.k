@@ -1,7 +1,7 @@
 namespace office_epub;
 
 import std;
-import .internal.core;
+import .internal.office_epub_core;
 
 struct EpubSpine {
     ok:       bool = false,
@@ -22,7 +22,7 @@ fn list_chapters(mimetype: const u8[:], spine_xml: const u8[:]) -> EpubSpine {
     }
     var chapters: i64 = 0;
     for i in 0..spine_xml.len {
-        if core::match_at(spine_xml, i, "<itemref") {
+        if office_epub_core::match_at(spine_xml, i, "<itemref") {
             chapters += 1;
         }
     }
