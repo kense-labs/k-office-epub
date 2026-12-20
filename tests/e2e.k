@@ -11,5 +11,9 @@ fn main() {
 
     let empty = office_epub::list_chapters("application/epub+zip", "<spine/>");
     assert(!empty.ok && empty.rc == 2);
+    assert(office_epub::epub_diagnostic(0) == "ok");
+    assert(office_epub::epub_diagnostic(1) == "invalid_epub_mimetype");
+    assert(office_epub::epub_diagnostic(2) == "empty_epub_spine");
+    assert(office_epub::epub_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
