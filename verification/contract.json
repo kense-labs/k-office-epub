@@ -1,0 +1,8 @@
+{
+  "scope": "EPUB 电子书 OPF Spine 章节清单解析器，校验 `application/epub+zip` 声明并统计 `<itemref` 线性章节数。",
+  "domain": "MIME 声明与含多章节 OPF Spine 样本共 24 组电子书章节枚举验证。",
+  "mutant": [
+    "    if chapters == 0 {",
+    "    if false {"
+  ]
+}
