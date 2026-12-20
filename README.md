@@ -1,6 +1,6 @@
 # k-office-epub
 
-K1399 · 电子书封装 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1399 · 电子书封装 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 EPUB 电子书 OPF Spine 章节清单解析器，校验 `application/epub+zip` 声明并统计 `<itemref` 线性章节数。
 
@@ -11,7 +11,7 @@ EPUB 电子书 OPF Spine 章节清单解析器，校验 `application/epub+zip` �
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import office_epub;`：
 
 ```sh
-k add kense-labs/k-office-epub --version "^0.1.0"
+k add kense-labs/k-office-epub --version "^0.1.1"
 k lock
 k audit
 ```

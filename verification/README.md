@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `7c1e1e1b89d3611db1e8832b33fa75f209f4c55d`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `b4b2dc4162813e29e7081418f2ef6c8c14b5b119`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为EPUB 电子书 OPF Spine 章节清单解析器，校验 `application/epub+zip` 声明并统计 `<itemref` 线性章节数。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 10 个，为假的有 14 个。
 - 输入边界为MIME 声明与含多章节 OPF Spine 样本共 24 组电子书章节枚举验证。
