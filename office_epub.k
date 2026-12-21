@@ -9,14 +9,14 @@ struct EpubSpine {
     chapters: i64  = 0,
 }
 
-fn epub_diagnostic(rc: i64) -> const u8[:] {
+inline fn epub_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_epub_mimetype"; }
     if rc == 2 { return "empty_epub_spine"; }
     return "unknown_error";
 }
 
-fn list_chapters(mimetype: const u8[:], spine_xml: const u8[:]) -> EpubSpine {
+inline fn list_chapters(mimetype: const u8[:], spine_xml: const u8[:]) -> EpubSpine {
     if mimetype != "application/epub+zip" {
         return EpubSpine { ok: false, rc: 1, .. };
     }
